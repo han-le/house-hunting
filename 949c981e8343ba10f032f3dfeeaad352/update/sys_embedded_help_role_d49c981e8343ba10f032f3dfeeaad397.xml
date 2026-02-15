@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_863275_house_h_0.user" name="x_863275_house_h_0.user">109c981e8343ba10f032f3dfeeaad395</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-15 22:00:39</sys_created_on>
+        <sys_id>d49c981e8343ba10f032f3dfeeaad397</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>109c981e8343ba10f032f3dfeeaad395</sys_name>
+        <sys_package display_value="House Hunting" source="x_863275_house_h_0">949c981e8343ba10f032f3dfeeaad352</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="House Hunting">949c981e8343ba10f032f3dfeeaad352</sys_scope>
+        <sys_update_name>sys_embedded_help_role_d49c981e8343ba10f032f3dfeeaad397</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-15 22:00:39</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
