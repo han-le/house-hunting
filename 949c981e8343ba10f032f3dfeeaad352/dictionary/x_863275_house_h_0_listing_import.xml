@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="363174968307ba10f032f3dfeeaad342" extends="sys_import_set_row" label="Listing Import" max_length="40" name="x_863275_house_h_0_listing_import" type="collection">
+        <element attributes="import_attribute_name=Size" label="Size" max_length="40" name="u_size" type="integer"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Address" label="Address" max_length="46" name="u_address" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Status" label="Status" max_length="40" name="u_status" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Listed" label="Listed" max_length="40" name="u_listed" type="glide_date"/>
+        <element attributes="import_attribute_name=Acre Lot" label="Acre Lot" max_length="15" name="u_acre_lot" type="decimal"/>
+        <element attributes="import_attribute_name=Year Built" label="Year Built" max_length="40" name="u_year_built" type="integer"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Note" label="Note" max_length="315" name="u_note" type="string"/>
+        <element attributes="import_attribute_name=Asking Price" label="Asking Price" max_length="40" name="u_asking_price" type="integer"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Area" label="Area" max_length="40" name="u_area" type="string"/>
+    </element>
+</database>

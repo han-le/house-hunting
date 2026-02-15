@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="New section 2" section_id="451b6c5a83c3ba10f032f3dfeeaad31b" sys_domain="global" table="x_863275_house_h_0_listing" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>note</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-15 23:04:03</sys_created_on>
+            <sys_id>891b6c5a83c3ba10f032f3dfeeaad346</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="New section 2" display_value="New section 2" name="x_863275_house_h_0_listing" sys_domain="global" view="Default view">451b6c5a83c3ba10f032f3dfeeaad31b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-15 23:04:03</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="DELETE">
+            <caption>New section 2</caption>
+            <header>false</header>
+            <name>x_863275_house_h_0_listing</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-15 23:04:02</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>451b6c5a83c3ba10f032f3dfeeaad31b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_863275_house_h_0_listing</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="House Hunting" source="x_863275_house_h_0">949c981e8343ba10f032f3dfeeaad352</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="House Hunting">949c981e8343ba10f032f3dfeeaad352</sys_scope>
+            <sys_update_name>sys_ui_section_451b6c5a83c3ba10f032f3dfeeaad31b</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-15 23:04:02</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="House Hunting">949c981e8343ba10f032f3dfeeaad352</application>
+        <file_path/>
+        <instance_id>3b4b7791db1a719cebdd2a5913961937</instance_id>
+        <instance_name>dev202902</instance_name>
+        <name>sys_ui_section_451b6c5a83c3ba10f032f3dfeeaad31b</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="New section 2" section_id="451b6c5a83c3ba10f032f3dfeeaad31b" sys_domain="global" table="x_863275_house_h_0_listing" version="3" view=""><sys_ui_element action="INSERT_OR_UPDATE"><element>note</element><position>0</position><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-15 23:04:03</sys_created_on><sys_id>891b6c5a83c3ba10f032f3dfeeaad346</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="New section 2" display_value="New section 2" name="x_863275_house_h_0_listing" sys_domain="global" view="Default view">451b6c5a83c3ba10f032f3dfeeaad31b</sys_ui_section><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-15 23:04:03</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption>New section 2</caption><header>false</header><name>x_863275_house_h_0_listing</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-02-15 23:04:02</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>451b6c5a83c3ba10f032f3dfeeaad31b</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_863275_house_h_0_listing</sys_name><sys_overrides/><sys_package display_value="House Hunting" source="x_863275_house_h_0">949c981e8343ba10f032f3dfeeaad352</sys_package><sys_policy/><sys_scope display_value="House Hunting">949c981e8343ba10f032f3dfeeaad352</sys_scope><sys_update_name>sys_ui_section_451b6c5a83c3ba10f032f3dfeeaad31b</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-02-15 23:04:02</sys_updated_on><sys_user/><title>false</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>-90208460</payload_hash>
+        <record_name>Listing</record_name>
+        <reverted_from/>
+        <source>3311ec5e8343ba10f032f3dfeeaad369</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-15 23:04:03</sys_created_on>
+        <sys_id>8d1b6c5a83c3ba10f032f3dfeeaad349</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19c638bf8900000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-15 23:04:03</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>411b6c5a5bc3ba1028186faa839b0949</update_guid>
+        <update_guid_history>411b6c5a5bc3ba1028186faa839b0949:-90208460</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-02-15 23:07:31</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>c853d7e098ba4d2184920fd8e8cb4c41</sys_id>
+        <sys_metadata>451b6c5a83c3ba10f032f3dfeeaad31b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>New section 2</sys_name>
+        <sys_package display_value="House Hunting" source="x_863275_house_h_0">949c981e8343ba10f032f3dfeeaad352</sys_package>
+        <sys_parent display_value="Listing">2d5168968383ba10f032f3dfeeaad344</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="House Hunting">949c981e8343ba10f032f3dfeeaad352</sys_scope>
+        <sys_scope_delete display_value="">44534ecaccc34bfaa61259b657fa8589</sys_scope_delete>
+        <sys_update_name>sys_ui_section_451b6c5a83c3ba10f032f3dfeeaad31b</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_451b6c5a83c3ba10f032f3dfeeaad31b">8d1b6c5a83c3ba10f032f3dfeeaad349</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-02-15 23:07:31</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

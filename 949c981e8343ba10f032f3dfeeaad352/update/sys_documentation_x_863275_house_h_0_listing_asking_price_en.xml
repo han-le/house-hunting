@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="asking_price" label="Asking Price" language="en" table="x_863275_house_h_0_listing">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>asking_price</element>
+            <help/>
+            <hint/>
+            <label>Asking Price</label>
+            <language>en</language>
+            <name>x_863275_house_h_0_listing</name>
+            <plural/>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-02-15 23:01:26</sys_created_on>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_name>Asking Price</sys_name>
+            <sys_package display_value="House Hunting" source="x_863275_house_h_0">949c981e8343ba10f032f3dfeeaad352</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="House Hunting">949c981e8343ba10f032f3dfeeaad352</sys_scope>
+            <sys_update_name>sys_documentation_x_863275_house_h_0_listing_asking_price_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-02-15 23:01:27</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

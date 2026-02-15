@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="2d5168968383ba10f032f3dfeeaad344" label="Listing" max_length="40" name="x_863275_house_h_0_listing" type="collection">
+        <element label="Price Per Sqft" max_length="40" name="price_per_sqft" type="string"/>
+        <element label="Asking Price" max_length="40" name="asking_price" type="integer"/>
+        <element label="Last Sold" max_length="40" name="last_sold" type="integer"/>
+        <element label="Note" max_length="500" name="note" type="string"/>
+        <element label="Listed" max_length="40" name="listed" type="glide_date"/>
+        <element label="Sold Price" max_length="40" name="sold_price" type="integer"/>
+        <element label="Size" max_length="40" name="size" type="integer"/>
+        <element label="Area" max_length="32" name="area" reference="cmn_location" type="reference"/>
+        <element display="true" label="Address" max_length="70" name="address" type="string"/>
+        <element label="Acre Lot" max_length="255" name="acre_lot" type="float"/>
+        <element label="Year Built" max_length="255" name="year" type="integer"/>
+        <element choice="3" default="active" label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Sold" sequence="2" value="sold"/>
+                <element inactive_on_update="false" label="Active" sequence="0" value="active"/>
+                <element inactive_on_update="false" label="Pending" sequence="1" value="pending"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="URL" max_length="1024" name="url" type="url"/>
+        <element label="Last Sold Price" max_length="40" name="last_sold_price" type="integer"/>
+        <index name="index">
+            <element name="area"/>
+        </index>
+    </element>
+</database>
